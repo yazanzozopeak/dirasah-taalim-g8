@@ -1,13 +1,7 @@
-# دراسة وتعليم
-> دروس تفاعلية أصلية باللغة العربية. هذه الحزمة مسودة محلية غير منشورة.
+# دراسة وتعليم | جبر الثامن في سوريا
 
-## الصف الثامن — سوريا
-- [الجمع والطرح: الطالب](./student.md)
-- [الجمع والطرح: الأستاذ](./teacher.md)
+[الرئيسية](https://yazanzozopeak.github.io/dirasah-taalim-g8/) · [الفهرس](https://yazanzozopeak.github.io/dirasah-taalim-g8/sitemap.html)
 
-
-- [الدرس ٢: الضرب للأعداد العادية](/multiply.md)
-- [تحضير الدرس ٢](/multiply-teacher.md)
-
-- [الدرس ٣: القسمة للأعداد العادية](/divide.md)
-- [تحضير الدرس ٣](/divide-teacher.md)
+- الجمع والطرح: [الدرس](https://yazanzozopeak.github.io/dirasah-taalim-g8/add-subtract.html) · [التحضير](https://yazanzozopeak.github.io/dirasah-taalim-g8/teacher.html) · [Markdown الطالب](https://yazanzozopeak.github.io/dirasah-taalim-g8/student.md) · [Markdown الأستاذ](https://yazanzozopeak.github.io/dirasah-taalim-g8/teacher.md)
+- الضرب: [الدرس](https://yazanzozopeak.github.io/dirasah-taalim-g8/multiply.html) · [التحضير](https://yazanzozopeak.github.io/dirasah-taalim-g8/multiply-teacher.html) · [Markdown الطالب](https://yazanzozopeak.github.io/dirasah-taalim-g8/multiply.md) · [Markdown الأستاذ](https://yazanzozopeak.github.io/dirasah-taalim-g8/multiply-teacher.md)
+- القسمة: [الدرس](https://yazanzozopeak.github.io/dirasah-taalim-g8/divide.html) · [التحضير](https://yazanzozopeak.github.io/dirasah-taalim-g8/divide-teacher.html) · [Markdown الطالب](https://yazanzozopeak.github.io/dirasah-taalim-g8/divide.md) · [Markdown الأستاذ](https://yazanzozopeak.github.io/dirasah-taalim-g8/divide-teacher.md)

@@ -2,11 +2,11 @@
 
 Interactive Arabic mathematics for Grade 8 · Syria · Algebra, Unit 1.
 
-[Live lessons / الدروس المباشرة](https://dirasah-g8-fraction-lab.softredwood8.chatgpt.site/)
+[Live lessons / الدروس المباشرة](https://yazanzozopeak.github.io/dirasah-taalim-g8/)
 
 | الدرس | ملفات الطالب | ملفات الأستاذ |
 |---|---|---|
-| ١. الجمع والطرح للأعداد العادية | [HTML](index.html) · [Markdown](student.md) | [HTML](teacher.html) · [Markdown](teacher.md) |
+| ١. الجمع والطرح للأعداد العادية | [HTML](add-subtract.html) · [Markdown](student.md) | [HTML](teacher.html) · [Markdown](teacher.md) |
 | ٢. الضرب للأعداد العادية | [HTML](multiply.html) · [Markdown](multiply.md) | [HTML](multiply-teacher.html) · [Markdown](multiply-teacher.md) |
 | ٣. القسمة للأعداد العادية | [HTML](divide.html) · [Markdown](divide.md) | [HTML](divide-teacher.html) · [Markdown](divide-teacher.md) |
 
