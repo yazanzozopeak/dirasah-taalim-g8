@@ -2,7 +2,7 @@
 
 Interactive Arabic mathematics for Grade 8 · Syria · Algebra, Unit 1.
 
-مشروع تعليمي مجاني من إعداد يزن، مؤسس [ZoZoPeak.com](https://zozopeak.com/).
+مشروع تعليمي مجاني من إعداد يزن، مؤسس ZoZoPeak.
 
 [Live lessons / الدروس المباشرة](https://yazanzozopeak.github.io/dirasah-taalim-g8/)
 
